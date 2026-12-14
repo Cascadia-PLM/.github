@@ -1,0 +1,3 @@
+# Shows the "Sponsor" button on every public Cascadia-PLM repository that has
+# Sponsorships turned on in its settings and no FUNDING.yml of its own.
+github: Cascadia-PLM
